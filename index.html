@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>B Wellness Works | Holistic Wellness Solutions</title>
+<meta name="description" content="Holistic wellness coaching for mind, body and lifestyle. 1:1, group and corporate packages, free resets and virtual programs, because healing starts with daily choices.">
+<link rel="icon" href="images/logo-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ================= SITE HEADER ================= -->
+<header class="col site-head">
+  <a href="#home"><img src="images/logo-icon.png" alt="B Wellness Works logo"></a>
+  <a href="#home" class="site-title">B Wellness Works</a>
+  <p class="tagline">Holistic Wellness Solutions</p>
+</header>
+
+<!-- ================= TAB MENU ================= -->
+<nav class="col">
+  <div class="menu-bar">
+    <button class="menu-toggle" onclick="document.getElementById('menu').classList.toggle('open')">☰ MENU</button>
+    <ul id="menu">
+      <li><a href="#home" data-page="home">Home</a></li>
+      <li><a href="#about" data-page="about">About</a></li>
+      <li><a href="#services" data-page="services">Services</a></li>
+      <li><a href="#book" data-page="book">Book a Session</a></li>
+      <li><a href="#events" data-page="events">Activities &amp; Events</a></li>
+      <li><a href="#gallery" data-page="gallery">Gallery</a></li>
+      <li><a href="#contact" data-page="contact">Contact</a></li>
+      <li><a href="#shop" data-page="shop">Shop</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="col">
+
+<!-- ======================= HOME ======================= -->
+<section class="page" id="home">
+  <h1 class="home-title">Holistic Wellness Solutions</h1>
+  <p class="home-subtitle">Healing Starts With Daily Choices</p>
+
+  <!-- 📷 Home photo: upload your photo to images/home-photo.jpg -->
+  <div class="home-photo">
+    <img src="images/home-photo.jpg" alt="Yoga headstand on a deck beside a mountain lake" onerror="this.parentNode.classList.add('empty')">
+    <span class="home-photo-note">Photo goes here: upload it as images/home-photo.jpg</span>
+  </div>
+
+  <div class="free-consult">
+    <div>
+      <p class="free-consult-tag">Free</p>
+      <h2>FREE 1:1 Consultation</h2>
+      <p>Start with a free 15-minute one-on-one consultation. Talk through your goals, ask questions and find the right coaching path for you, with no cost and no commitment.</p>
+    </div>
+    <a href="https://cal.com/bwellnesscoachm/book-a-consultation-session" target="_blank" rel="noopener" class="btn">Book your free consultation</a>
+  </div>
+
+  <p class="travel-note"><strong>Traveling Coaching &amp; Programs:</strong> B Wellness Works comes to you. B Wellness travels to bring coaching sessions, yoga classes, workshops and wellness programs to your home, workplace, event or community space, and 1:1 coaching is also available virtually from anywhere.</p>
+
+  <p><strong>Coaching Packages:</strong> Ready for 1:1 support? Ask about <a href="#services">Emerald Coaching</a>, a 30-day virtual program, or book a <a href="https://cal.com/bwellnesscoachm/book-a-consultation-session" target="_blank" rel="noopener">FREE 15-minute 1:1 consultation</a>.</p>
+  <p><strong>Corporate Wellness:</strong> Looking to boost employee wellness and productivity? Complete the form below to request corporate pricing. Workshops, one-on-one coaching or a hybrid approach can be tailored to your company's needs.</p>
+  <ul><li>Workshops include an interactive session, an educational module (healthy fats, label reading and more) and Q&amp;A.</li></ul>
+  <p><strong>Group Coaching &amp; Programs:</strong> Questions about Lemon Balm Coaching or the Free 3-Day Reset? Send a message and you'll hear back within two business days.</p>
+
+  <p class="contact-direct"><strong>Reach us directly:</strong> Phone <a href="tel:+13128849086">312-884-9086</a> · <a href="https://bwellnessworks.com/" target="_blank" rel="noopener">bwellnessworks.com</a></p>
+
+  <form id="home-form" novalidate>
+    <label for="h-name">Name <span class="req">(required)</span></label>
+    <input id="h-name" name="name" required>
+    <label for="h-email">Email <span class="req">(required)</span></label>
+    <input id="h-email" name="email" type="email" required>
+    <label for="h-phone">Phone</label>
+    <input id="h-phone" name="phone" type="tel">
+    <fieldset id="home-interest">
+      <legend>What services are you seeking? <span class="req">(required)</span></legend>
+      <label><input type="checkbox" name="interest" value="Start Journey: Health Coach Service"> Start Journey: Health Coach Service</label>
+      <label><input type="checkbox" name="interest" value="Beginners Yoga"> Beginners Yoga</label>
+      <label><input type="checkbox" name="interest" value="Workshop: Employee Wellness"> Workshop: Employee Wellness</label>
+      <label><input type="checkbox" name="interest" value="Individual Health Coaching"> Individual Health Coaching</label>
+      <label><input type="checkbox" name="interest" value="Brand Partnership"> Brand Partnership</label>
+      <label><input type="checkbox" name="interest" value="Health &amp; Wellness Workshop"> Health &amp; Wellness Workshop</label>
+    </fieldset>
+    <label for="h-message">Additional Information <span class="req">(required)</span></label>
+    <textarea id="h-message" name="message" required></textarea>
+    <input type="hidden" name="form_type" value="Home page inquiry">
+    <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+    <button class="btn block" type="submit">Submit</button>
+    <p class="form-status" id="home-status" role="status"></p>
+  </form>
+
+  <p style="margin-top:2rem">I look forward to connecting with you!</p>
+
+  <!-- ================= FEATURED E-BOOK ================= -->
+  <section class="ebook-feature" aria-label="Featured e-book">
+    <div class="ebook-cover">
+      <img src="images/product-ebook.jpg" alt="Flames Within e-book cover"
+           onerror="if(!this.dataset.tried){this.dataset.tried=1;this.src='https://cdn.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=959,fit=crop,q=100/cdn-ecommerce/store_01KGK8JNM4TYK9EH6A2EX8F8QK/assets/2a155e1b-0b96-4a63-809f-53386a4b2c2d.png'}else{this.parentNode.classList.add('empty')}">
+      <span class="ebook-tag">New</span>
+    </div>
+    <div class="ebook-info">
+      <p class="eyebrow">Featured e-book</p>
+      <h2>Flames Within: Navigating Life with Inflammation</h2>
+      <p class="ebook-sub">A digital guide to understanding and managing inflammation</p>
+      <p class="ebook-price">$14.99</p>
+      <p>Experiencing inflammation can make daily life challenging, particularly when symptoms are difficult to articulate. This book provides clear insights into how inflammation impacts the body's healing processes and offers support throughout your journey. Recognizing that your body is the primary healer, understanding inflammation is a crucial step in supporting its function.</p>
+      <div class="actions">
+        <!-- ✏️ "Buy the e-book" goes to her current store page for this e-book. Swap in a Stripe Payment Link later if you like. -->
+        <a href="https://buy.stripe.com/00w9AUaSe8nw4RQ3KA5Vu01" target="_blank" rel="noopener" class="btn">Buy the e-book</a>
+        <a href="#shop" class="btn outline">View in shop</a>
+      </div>
+    </div>
+  </section>
+
+  <h2>What Clients Say About Coach M</h2>
+  <div class="quote"><div class="stars">★★★★★</div><p>From my sessions with Coach M, I knew she was the coach for me. I had never had a health coach before. It changed my focus to planning and creating healthier meals and snacks for myself. Thank you, Coach M.</p><cite>Coaching client</cite></div>
+  <div class="quote"><div class="stars">★★★★★</div><p>Working with Coach M was an amazing experience. She was very supportive and always encouraging, even when I had setbacks. She reminded me that I could always make progress, even when I was struggling. Coach M also provided me with helpful resources that would support me in my health journey.</p><cite>Coaching client</cite></div>
+  <div class="quote"><div class="stars">★★★★★</div><p>Coach M helped me achieve my fitness goals and provided me with essential tools, such as resources, to help me maintain my new journey toward a healthier lifestyle.</p><cite>Coaching client</cite></div>
+</section>
+
+<!-- ======================= ABOUT ======================= -->
+<section class="page" id="about">
+  <h1>Our Mission</h1>
+  <div class="about-photo"><img src="images/product-consultation.jpg" alt="Me’sha Burton, Wellness Coach and Certified Yoga Instructor, at her desk"></div>
+  <p class="lead"><strong>Me’sha Burton</strong> is a traveling Wellness Coach and Certified Yoga Instructor, and the founder of B Wellness Works.</p>
+  <p>She holds certifications in health and wellness and in yoga, bringing both together to help clients build healthier habits, move with confidence and care for their mind and body.</p>
+  <p>At B Wellness Works, we empower you to transform your life and become your healthiest self with guidance that fits your real life.</p>
+  <p>Our mission is to coach and support you through holistic wellness solutions that nurture your physical, mental, and emotional well-being, helping you make enjoyable, sustainable swaps while addressing the root causes behind your habits, because healing starts with daily choices.</p>
+  <p><strong>Our approach to health:</strong></p>
+  <p>We combine yoga exercises with practical health and wellness adaptations, adjusting each pose, movement and habit to your body, fitness level and schedule, so every client can practice safely and make progress at their own pace.</p>
+  <ul>
+    <li>Physical, mental and emotional well-being</li>
+    <li>Yoga and movement adapted for every body</li>
+    <li>Root causes, not quick fixes</li>
+    <li>Simple, sustainable and supportive</li>
+    <li>Adapted for real life</li>
+  </ul>
+  <div class="clear"></div>
+  <div class="strip">
+    <img src="images/about.jpg" alt="Meditating on a mat in the sand" loading="lazy">
+    <img src="images/mat-stretch.jpg" alt="Downward dog yoga stretch on a mat" loading="lazy">
+    <img src="images/kettlebell.jpg" alt="Kettlebell squat workout" loading="lazy">
+  </div>
+  <p class="pull">“Where wellness meets your daily lifestyle, empowering you to care for your body and mind in ways that feel natural, achievable, and personal.”</p>
+  <div class="actions">
+    <a href="https://form.jotform.com/260525175467057" target="_blank" rel="noopener" class="btn">Start your journey</a>
+    <a href="#contact" class="btn outline">Contact Coach M</a>
+  </div>
+</section>
+
+<!-- ======================= SERVICES ======================= -->
+<section class="page" id="services">
+  <div class="blue-band" role="presentation"></div>
+  <h1>Our Services: Packages and Coaching Programs</h1>
+  <p class="lead">Coaching designed around you, your team or your community, so healthier habits feel doable and last. Tap a package to see the details.</p>
+
+  <!-- Emerald Coaching -->
+  <details class="package featured">
+    <summary>
+      <div class="kind">1:1 coaching · 30 days</div>
+      <h3>Emerald Coaching</h3>
+      <div class="price">$200<small>30-day program</small></div>
+      <span class="toggle">View details</span>
+    </summary>
+    <div class="detail">
+      <img class="package-photo" src="images/package-emerald.jpg" alt="Emerald Coaching: woman stretching, with the B Wellness Works logo" loading="lazy">
+      <p>A personalized virtual coaching program designed to build your confidence and knowledge around movement, stretching, nutrition and lifestyle habits. We dive deep into your personal health journey, explore current challenges and create actionable strategies tailored to your unique needs.</p>
+      <h4>Who it's for</h4>
+      <ul>
+        <li>Individuals ready to take control of their health and wellness</li>
+        <li>Those seeking personalized guidance and accountability</li>
+        <li>People who want sustainable habits and confidence in their wellness journey</li>
+      </ul>
+      <h4>What's included</h4>
+      <ul>
+        <li>Personalized guidance tailored to your goals and needs</li>
+        <li>Weekly check-ins to adjust plans and answer questions</li>
+        <li>Written training plans and lifestyle/behavior change support</li>
+        <li>Open communication via text and email</li>
+        <li>Access to a supportive community via GroupMe</li>
+        <li>Resources and educational content for your journey</li>
+        <li>Wellness kit upon completion to celebrate your progress</li>
+      </ul>
+      <a href="https://pci.jotform.com/form/260745226958164" target="_blank" rel="noopener" class="btn">Start Emerald training today</a>
+    </div>
+  </details>
+
+  <!-- Corporate Wellness -->
+  <details class="package">
+    <summary>
+      <div class="kind">For teams &amp; organizations</div>
+      <h3>Corporate Wellness Package</h3>
+      <div class="price">Contact for pricing</div>
+      <span class="toggle">View details</span>
+    </summary>
+    <div class="detail">
+      <img class="package-photo" src="images/package-corporate.jpg" alt="Corporate Wellness: pink lotus with the B Wellness Works logo" loading="lazy">
+      <p>Educate, motivate and inspire employees to adopt healthier habits that enhance focus, energy and overall productivity. Choose workshops, one-on-one coaching or a hybrid approach, with practical, easy-to-implement tools tailored to your company's unique needs.</p>
+      <h4>Who it's for</h4>
+      <ul>
+        <li>Companies looking to boost employee wellness and productivity</li>
+        <li>Teams seeking approachable strategies for diet, exercise and lifestyle</li>
+        <li>Organizations fostering a healthier, more engaged workforce</li>
+      </ul>
+      <h4>Session details</h4>
+      <ul>
+        <li>Workshops (45–60 minutes): 25-min interactive workshop, 20-min educational module (healthy fats, label reading and more) and 15-min Q&amp;A</li>
+        <li>1:1 online coaching: a deep dive into individual needs with a personalized nutrition, exercise and lifestyle plan</li>
+        <li>Flexible session packages and pricing available on request</li>
+      </ul>
+      <a href="#contact" class="btn outline" onclick="checkInterest('Workshop: Employee Wellness')">Request corporate pricing</a>
+    </div>
+  </details>
+
+  <!-- Lemon Balm -->
+  <details class="package">
+    <summary>
+      <div class="kind">Small-group coaching</div>
+      <h3>Lemon Balm Coaching</h3>
+      <div class="price">$60<small>per person · 45 min · up to 10 participants</small></div>
+      <span class="toggle">View details</span>
+    </summary>
+    <div class="detail">
+      <img class="package-photo" src="images/package-lemon-balm.jpg" alt="Lemon Balm: lotus flower with the B Wellness Works logo" loading="lazy">
+      <p>A supportive, small-group experience designed to help you gain clarity, increase self-awareness and improve productivity without overwhelm. Ideal if you're feeling stuck, mentally scattered, or ready to work toward your goals in a calm, encouraging environment.</p>
+      <h4>What to expect</h4>
+      <ul>
+        <li>A short grounding exercise to help you settle in</li>
+        <li>Guided group coaching focused on clarity, goals and growth</li>
+        <li>Simple discussions to understand your patterns and habits</li>
+        <li>Interactive reflection (sharing is optional)</li>
+        <li>One clear takeaway or action step you can apply right away</li>
+      </ul>
+      <h4>Participants often leave feeling</h4>
+      <ul>
+        <li>More focused, clear and motivated to take action</li>
+        <li>More aware of their thoughts, habits and goals</li>
+        <li>Supported and encouraged</li>
+      </ul>
+      <a href="https://pci.jotform.com/form/260745226958164" target="_blank" rel="noopener" class="btn outline">Book Lemon Balm group training</a>
+    </div>
+  </details>
+
+  <h2>Start With a Single Session</h2>
+  <div class="strip">
+    <img src="images/meditating-mat.jpg" alt="Woman meditating on a mat" loading="lazy">
+    <img src="images/mat-stretch.jpg" alt="Woman stretching on a mat" loading="lazy">
+    <img src="images/lotus-hand.jpg" alt="Hand holding a lotus flower" loading="lazy">
+  </div>
+  <!-- ✏️ Add the class price and length when known, e.g. "Yoga Class ($XX · 60 min):" -->
+  <div class="session"><p><strong>Yoga Class:</strong> A beginner-friendly flow that links breath and movement to build strength, flexibility and calm, with poses adapted to your body and level.</p><a href="#book">Book now →</a></div>
+  <div class="session"><p><strong>1:1 Consultation (Free · 15 min):</strong> A revitalizing session with meditation, relaxation and holistic techniques designed to renew your energy and well-being.</p><a href="#book">Book now →</a></div>
+  <div class="session"><p><strong>Health Workshops ($125 · 60 min):</strong> Learn about nutrition, fitness and overall well-being, and gain knowledge to reach your wellness goals.</p><a href="#shop">View in shop →</a></div>
+  <div class="session"><p><strong>Flames Within e-book ($14.99 · digital guide):</strong> Practical strategies and evidence-based tips for understanding and managing inflammation.</p><a href="#shop">View in shop →</a></div>
+</section>
+
+<!-- ======================= BOOK A SESSION (Cal.com) ======================= -->
+<section class="page" id="book">
+  <img class="banner banner-wide" src="images/book-yoga-class.jpg" alt="Three women in a yoga class raising their arms overhead">
+  <p>Choose a session, then pick a time that works for you. You'll get a confirmation email with your session details right away.</p>
+  <div class="cal-box" id="cal-inline">
+    <div class="placeholder">The booking calendar will appear here once you add your Cal.com link in the <code>SETTINGS</code> section at the bottom of this file.</div>
+  </div>
+  <p class="small muted" style="margin-top:1rem">Prefer to talk first? Call <a href="tel:+13128849086">312-884-9086</a> or <a href="#contact">send a message</a>.</p>
+  <img class="page-photo" src="images/book-studio.jpg" alt="Sunlit yoga studio with a mat, open doors and an ocean view" loading="lazy">
+</section>
+
+<!-- ======================= ACTIVITIES & EVENTS ======================= -->
+<section class="page" id="events">
+  <h1>Activities &amp; Events</h1>
+  <p class="lead">Affordable, supportive and non-intimidating ways to reset your body, reconnect with yourself and restore your energy.</p>
+
+  <article class="program" id="three-day-reset">
+    <img src="images/tired-woman.jpg" alt="Tired woman yawning" onerror="this.classList.add('missing')">
+    <span class="badge">Free</span>
+    <h2 style="margin-top:0">Free 3-Day Reset</h2>
+    <div class="tagline">Reset. Reconnect. Restore, in just 25 minutes a day!</div>
+    <p>Are you feeling fatigued, inflamed, overwhelmed, or out of touch with your body? This free 3-day reset is thoughtfully designed to gently restore balance, without extreme measures, lengthy workouts, or complex plans.</p>
+    <p>In just 3 days, you'll incorporate small, intentional practices that lead to significant improvements in your physical, mental, and emotional well-being.</p>
+    <p><strong>This challenge introduces you to the B Wellness Works approach to health:</strong></p>
+    <ul>
+      <li>Simple</li>
+      <li>Sustainable</li>
+      <li>Supportive</li>
+      <li>Adapted for real life</li>
+    </ul>
+    <a href="https://form.jotform.com/260748710313049" target="_blank" rel="noopener" class="btn">Sign up now</a>
+  </article>
+
+  <article class="program">
+    <img src="images/ab-challenge.jpg" alt="Woman in workout clothes" onerror="this.classList.add('missing')">
+    <span class="badge">Free</span>
+    <h2 style="margin-top:0">30-Day AB Challenge</h2>
+    <!-- ✏️ Update the start date for the next round -->
+    <div class="tagline">Mid-section out of whack? Join our 30-Day AB Challenge beginning May 1st.</div>
+    <p>Reset your body, reconnect with yourself, and restore your energy. Start today. This is a great next step for you: affordable, supportive, and non-intimidating 💚</p>
+    <a href="https://form.jotform.com/261103984315050" target="_blank" rel="noopener" class="btn outline">Join the free challenge</a>
+  </article>
+
+  <div class="strip">
+    <img src="images/kettlebell.jpg" alt="Woman lifting a kettlebell" loading="lazy">
+    <img src="images/kettlebell-squat.jpg" alt="Woman squatting with two kettlebells" loading="lazy">
+    <img src="images/fitness-pose.jpg" alt="Woman in a fitness pose" loading="lazy">
+  </div>
+  <div class="free-consult">
+    <div>
+      <h2>Sessions &amp; Classes</h2>
+      <p>See every session, class and workshop Coach M is currently offering, and book a time that works for you.</p>
+    </div>
+    <a href="#book" class="btn">See all sessions &amp; book</a>
+  </div>
+</section>
+
+<!-- ======================= GALLERY ======================= -->
+<section class="page" id="gallery">
+  <h1>Gallery</h1>
+  <p>Mind, body &amp; daily choices.</p>
+  <!-- 📷 Add or swap photos: use images/your-photo.jpg for your own uploads -->
+  <div class="gallery-grid">
+    <img src="images/gallery-yoga-class.jpg" alt="Yoga class with arms raised overhead" loading="lazy">
+    <img src="images/lotus-pink.jpg" alt="Pink lotus flower in bloom" loading="lazy">
+    <img src="images/hero.jpg" alt="Yoga on the beach" loading="lazy">
+    <img src="images/gallery-logo.png" alt="B Wellness Works logo" loading="lazy" class="logo-tile">
+    <img src="images/about.jpg" alt="Meditating on a mat in the sand" loading="lazy">
+    <img src="images/gallery-yoga-twist.jpg" alt="Group yoga class in a seated twist" loading="lazy">
+    <img src="images/breathe-sign.jpg" alt="Pink breathe neon sign" loading="lazy">
+    <img src="images/yoga-stretch.jpg" alt="Woman stretching in a yoga pose" loading="lazy">
+    <img src="images/meditating-mat.jpg" alt="Woman meditating on a mat" loading="lazy">
+    <img src="images/lemon-tea.jpg" alt="Cup of tea with lemon" loading="lazy">
+    <img src="images/woman-sunlight.jpg" alt="Woman looking up in the sunlight" loading="lazy">
+    <img src="images/mat-stretch.jpg" alt="Downward dog yoga stretch" loading="lazy">
+    <img src="images/workout-woman.jpg" alt="Woman in workout clothes" loading="lazy">
+    <img src="images/fitness-pose.jpg" alt="Woman in a fitness pose" loading="lazy">
+    <img src="images/kettlebell-squat.jpg" alt="Woman squatting with two kettlebells" loading="lazy">
+    <img src="images/lotus-purple.jpg" alt="Purple lotus flower" loading="lazy">
+    <img src="images/white-stones.jpg" alt="Stacked white stones" loading="lazy">
+    <img src="images/kettlebell.jpg" alt="Kettlebell squat" loading="lazy">
+  </div>
+</section>
+
+<!-- ======================= CONTACT (Formspree) ======================= -->
+<section class="page" id="contact">
+  <h1>Contact and Hire B Wellness Works</h1>
+
+  <div class="mosaic">
+    <img class="big" src="images/about.jpg" alt="Meditating by the water">
+    <img src="images/flower.jpg" alt="Pink dahlia">
+    <img src="images/hero.jpg" alt="Yoga on the beach">
+  </div>
+
+  <p><strong>Coaching Packages:</strong> Ready for 1:1 support? Ask about <a href="#services">Emerald Coaching</a>, a 30-day virtual program, or book a <a href="#book">1:1 consultation</a>.</p>
+  <p><strong>Corporate Wellness:</strong> Looking to boost employee wellness and productivity? Complete the form below to request corporate pricing. Workshops, one-on-one coaching or a hybrid approach can be tailored to your company's needs.</p>
+  <ul><li>Workshops include an interactive session, an educational module (healthy fats, label reading and more) and Q&amp;A.</li></ul>
+  <p><strong>Group Coaching &amp; Programs:</strong> Questions about Lemon Balm Coaching or the Free 3-Day Reset? Send a message and you'll hear back within two business days.</p>
+
+  <p class="contact-direct"><strong>Reach us directly:</strong> Phone <a href="tel:+13128849086">312-884-9086</a> · <a href="https://bwellnessworks.com/" target="_blank" rel="noopener">bwellnessworks.com</a></p>
+
+  <form id="contact-form" novalidate>
+    <label for="name">Name <span class="req">(required)</span></label>
+    <input id="name" name="name" required>
+    <label for="email">Email <span class="req">(required)</span></label>
+    <input id="email" name="email" type="email" required>
+    <label for="phone">Phone</label>
+    <input id="phone" name="phone" type="tel">
+    <fieldset id="interest-set">
+      <legend>What services are you seeking? <span class="req">(required)</span></legend>
+      <label><input type="checkbox" name="interest" value="Start Journey: Health Coach Service"> Start Journey: Health Coach Service</label>
+      <label><input type="checkbox" name="interest" value="Beginners Yoga"> Beginners Yoga</label>
+      <label><input type="checkbox" name="interest" value="Workshop: Employee Wellness"> Workshop: Employee Wellness</label>
+      <label><input type="checkbox" name="interest" value="Individual Health Coaching"> Individual Health Coaching</label>
+      <label><input type="checkbox" name="interest" value="Brand Partnership"> Brand Partnership</label>
+      <label><input type="checkbox" name="interest" value="Health &amp; Wellness Workshop"> Health &amp; Wellness Workshop</label>
+    </fieldset>
+    <label for="message">Additional Information <span class="req">(required)</span></label>
+    <textarea id="message" name="message" required></textarea>
+    <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+    <button class="btn block" type="submit">Submit</button>
+    <p class="form-status" id="form-status" role="status"></p>
+  </form>
+
+  <p style="margin-top:2rem">I look forward to connecting with you!</p>
+</section>
+
+<!-- ======================= SHOP ======================= -->
+<section class="page" id="shop">
+  <h1>Store</h1>
+  <p class="lead">Digital guides, one-on-one consultations and workshops to support your wellness journey, wherever you are.</p>
+
+  <div class="shop-bar" style="margin-top:1.6rem">
+    <span id="count"></span>
+    <label style="display:flex;align-items:center;gap:10px;margin:0">Sort by:
+      <select id="sort" onchange="renderProducts()">
+        <option value="default">Default</option>
+        <option value="low">Price (low to high)</option>
+        <option value="high">Price (high to low)</option>
+      </select>
+    </label>
+  </div>
+
+  <div id="products"></div>
+
+  <p class="muted" style="margin-top:1.6rem">Questions about a product? <a href="#contact">Send a message</a> or call <a href="tel:+13128849086">312-884-9086</a>.</p>
+</section>
+
+</main>
+
+<!-- ================= FOOTER (stacked widgets) ================= -->
+<footer class="col site-foot">
+  <div class="widget">
+    <h4>Explore</h4>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#events">Activities &amp; Events</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact and Hire</a></li>
+      <li><a href="#shop">Shop</a></li>
+    </ul>
+  </div>
+  <div class="widget">
+    <h4>Contact B Wellness Works</h4>
+    <p>Phone: <a href="tel:+13128849086">312-884-9086</a></p>
+    <p>Website: <a href="https://bwellnessworks.com/" target="_blank" rel="noopener">bwellnessworks.com</a></p>
+    <p>Traveling wellness services: BWellness brings coaching sessions, yoga classes, workshops and wellness programs to your home, workplace, event or community space. 1:1 coaching is also available virtually.</p>
+  </div>
+  <p class="copyright">© <span id="year"></span> B Wellness Works. All rights reserved.</p>
+</footer>
+
+<script>
+/* =====================================================================
+   SETTINGS: paste your links here. This is the only part you need to
+   change to connect the booking calendar, forms and events.
+   ===================================================================== */
+const SETTINGS = {
+  // Cal.com: the part after cal.com/ in your booking link, e.g. "bwellnessworks/consultation"
+  // Shows her whole Cal.com page, so every session type she adds in Cal.com appears automatically.
+  calLink: "bwellnesscoachm",
+
+  // Formspree: your form endpoint, e.g. "https://formspree.io/f/abcd1234"
+  // (used by the home page form and the contact form)
+  formspreeEndpoint: "https://formspree.io/f/xpprrdar",
+
+  // Registration form for dated events (Google Form or Jotform link)
+  googleFormUrl: "",
+
+  // Optional Google Form pre-fill entry ID for the event name, e.g. "entry.123456789"
+  googleFormEventEntryId: ""
+};
+
+/* EVENTS: dated classes and workshops. Past events hide automatically.
+   Copy the example, remove the // at the start of each line, and edit.
+   date format: "YYYY-MM-DD"                                             */
+const EVENTS = [
+  // { title: "Lemon Balm Coaching", date: "2027-01-15", time: "6:00–6:45 PM", location: "Online (Zoom)", price: "$60", description: "Small-group coaching for clarity, goals and growth. Up to 10 participants." },
+];
+
+/* =====================================================================
+   SHOP PRODUCTS (Shop tab): edit, add or remove products here.
+   link: where the Buy/Book button goes (currently each product's page on her store).
+   image: the photo in /images. imageAlt: backup photo if the /images one is missing.
+   ===================================================================== */
+const PRODUCTS = [
+  {
+    name: "Flames Within: Navigating Life with Inflammation",
+    subtitle: "A digital guide to understanding and managing inflammation",
+    kind: "Digital e-book",
+    tag: "New",
+    price: 14.99,
+    duration: "",
+    button: "Buy now",
+    description: "Experiencing inflammation can make daily life challenging, particularly when symptoms are difficult to articulate. This book provides clear insights into how inflammation impacts the body's healing processes and offers support throughout your journey. Recognizing that your body is the primary healer, understanding inflammation is a crucial step in supporting its function.",
+    image: "images/product-ebook.jpg",
+    imageAlt: "https://cdn.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=959,fit=crop,q=100/cdn-ecommerce/store_01KGK8JNM4TYK9EH6A2EX8F8QK/assets/2a155e1b-0b96-4a63-809f-53386a4b2c2d.png",
+    // Stripe Payment Link for the e-book (permanent).
+    link: "https://buy.stripe.com/00w9AUaSe8nw4RQ3KA5Vu01"
+  },
+  {
+    name: "B Wellness Health Workshops",
+    subtitle: "Book your next wellness experience",
+    kind: "Workshop",
+    tag: "",
+    price: 125.00,
+    duration: "60 min",
+    button: "Book now",
+    description: "Join our Health Workshops to learn about nutrition, fitness, and overall well-being. Gain valuable knowledge to improve your health and achieve your wellness goals.",
+    image: "images/product-workshop.jpg",
+    imageAlt: "https://cdn.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=959,fit=crop,q=100/cdn-ecommerce/store_01KGK8JNM4TYK9EH6A2EX8F8QK/assets/b1b789ed-544b-42a0-b854-a466219111f8.png",
+    link: "https://cal.com/bwellnesscoachm/b-wellness-health-workshops"
+  },
+  {
+    name: "B Wellness Works 1 : 1 Consultation",
+    subtitle: "Book your next wellness experience",
+    kind: "1:1 Session",
+    tag: "",
+    price: 0,   // 0 shows as "Free"
+    duration: "15 min",
+    button: "Book now",
+    description: "Transform your mind and body with a revitalizing wellness session at Bwellness Works. Our expert coach will guide you through meditation, relaxation, and holistic techniques designed to renew your energy and well-being. Perfect for anyone seeking balance and inner peace in a serene environment.",
+    image: "images/product-consultation-studio.jpg",
+    imageAlt: "https://cdn.zyrosite.com/cdn-cgi/image/format=auto,w=768,h=959,fit=crop,q=100/cdn-ecommerce/store_01KGK8JNM4TYK9EH6A2EX8F8QK/assets/54550157-a3ff-4a95-881a-9c70a031122d.jpg",
+    link: "https://cal.com/bwellnesscoachm/book-a-consultation-session"
+  }
+];
+
+/* ===================== No need to edit below this line ===================== */
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+// ---- Tabbed pages: each menu tab shows one page, like a multi-page site ----
+function route(scroll) {
+  const id = decodeURIComponent(location.hash.slice(1)) || "home";
+  const target = document.getElementById(id);
+  const page = (target && target.closest(".page")) || document.getElementById("home");
+  document.querySelectorAll(".page").forEach(p => p.classList.toggle("active", p === page));
+  document.querySelectorAll("#menu a[data-page]").forEach(a => a.classList.toggle("active", a.dataset.page === page.id));
+  document.getElementById("menu").classList.remove("open");
+  const pageTitles = { home: "Holistic Wellness Solutions", about: "About", services: "Services", book: "Book a Session", events: "Activities & Events", gallery: "Gallery", contact: "Contact and Hire", shop: "Shop" };
+  document.title = "B Wellness Works | " + (pageTitles[page.id] || "");
+  if (target && target !== page) {
+    if (target.tagName === "DETAILS") target.open = true;
+    setTimeout(() => target.scrollIntoView({ behavior: "smooth", block: "start" }), 30);
+  } else if (scroll) {
+    window.scrollTo({ top: document.querySelector("nav").offsetTop - 10 });
+  }
+}
+window.addEventListener("hashchange", () => route(true));
+route(location.hash.length > 1);
+
+// Hide any photo that can't load
+document.querySelectorAll("main img").forEach(img => {
+  if (img.complete && img.naturalWidth === 0 && img.getAttribute("loading") !== "lazy") img.classList.add("missing");
+  img.addEventListener("error", () => img.classList.add("missing"));
+});
+
+// Pre-check a service in the contact form
+function checkInterest(value) {
+  document.querySelectorAll('#interest-set input').forEach(cb => { if (cb.value === value) cb.checked = true; });
+}
+
+// Cal.com booking calendar
+if (SETTINGS.calLink) {
+  document.getElementById("cal-inline").innerHTML = "";
+  (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+  Cal("init", { origin: "https://cal.com" });
+  Cal("inline", { elementOrSelector: "#cal-inline", calLink: SETTINGS.calLink, layout: "month_view" });
+  Cal("ui", { styles: { branding: { brandColor: "#147a85" } }, hideEventTypeDetails: false, layout: "month_view" });
+}
+
+// Dated events list
+function renderEvents() {
+  const list = document.getElementById("events-list");
+  if (!list) return; // dated events list removed: sessions are managed in Cal.com
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  const upcoming = EVENTS
+    .map((e, i) => ({ ...e, i, d: new Date(e.date + "T00:00:00") }))
+    .filter(e => e.d >= today)
+    .sort((a, b) => a.d - b.d);
+  if (!upcoming.length) {
+    list.innerHTML = '<p class="muted" style="border-top:1px solid var(--line);padding-top:1rem">New dates are coming soon. <a href="#contact">Send a message</a> to book a group or corporate session.</p>';
+    return;
+  }
+  list.innerHTML = upcoming.map(e => `
+    <article class="event">
+      <div class="date-badge"><div class="m">${e.d.toLocaleString("en-US", { month: "short" })}</div><div class="d">${e.d.getDate()}</div></div>
+      <div>
+        <div class="meta">${e.d.toLocaleDateString("en-US", { weekday: "long" })} · ${e.time} · ${e.location}${e.price ? " · " + e.price : ""}</div>
+        <h3>${e.title}</h3>
+        <p>${e.description}</p>
+      </div>
+      <button class="btn outline" onclick="openRegister(${e.i})">Register</button>
+    </article>`).join("");
+}
+function openRegister(i) {
+  const e = EVENTS[i];
+  if (!SETTINGS.googleFormUrl) { alert("Add your registration form link in the SETTINGS section to turn on registration."); return; }
+  let url = SETTINGS.googleFormUrl;
+  if (url.includes("docs.google.com")) {
+    url = url.split("?")[0] + "?embedded=true";
+    if (SETTINGS.googleFormEventEntryId) url += `&usp=pp_url&${SETTINGS.googleFormEventEntryId}=${encodeURIComponent(e.title + " (" + e.date + ")")}`;
+  }
+  document.getElementById("register-frame").src = url;
+  document.getElementById("register-title").textContent = "Register: " + e.title;
+  const box = document.getElementById("register-box");
+  box.classList.add("open");
+  box.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+function closeRegister() { document.getElementById("register-box").classList.remove("open"); }
+renderEvents();
+
+// Shop products
+function money(n) { return n === 0 ? "Free" : "$" + n.toFixed(2); }
+
+function renderProducts() {
+  const sort = document.getElementById("sort").value;
+  const list = PRODUCTS.map((p, i) => ({ ...p, i }));
+  if (sort === "low") list.sort((a, b) => a.price - b.price);
+  if (sort === "high") list.sort((a, b) => b.price - a.price);
+  document.getElementById("count").textContent = PRODUCTS.length + (PRODUCTS.length === 1 ? " product" : " products");
+  document.getElementById("products").innerHTML = list.map(p => `
+    <article class="product">
+      <div class="img-wrap">
+        <img src="${p.image}" data-fallback="${p.imageAlt || ""}" alt="${p.name}">
+        ${p.tag ? `<span class="tag">${p.tag}</span>` : ""}
+      </div>
+      <div>
+        <div class="kind">${p.kind}</div>
+        <h3>${p.name}</h3>
+        <div class="subtitle">${p.subtitle}</div>
+        <div class="price">${money(p.price)}${p.duration ? `<span>${p.duration}</span>` : ""}</div>
+        <p>${p.description}</p>
+        <a class="btn" href="${p.link || "#contact"}" ${p.link ? 'target="_blank" rel="noopener"' : ""}>${p.button}</a>
+      </div>
+    </article>`).join("");
+  // Use the /images copy if it exists, otherwise the backup photo from her current store
+  document.querySelectorAll(".product img").forEach(img => {
+    img.addEventListener("error", function onErr() {
+      if (img.dataset.fallback && img.src !== img.dataset.fallback) { img.src = img.dataset.fallback; img.dataset.fallback = ""; }
+      else { img.style.visibility = "hidden"; img.removeEventListener("error", onErr); }
+    });
+  });
+}
+renderProducts();
+
+// Home + contact forms → Formspree → client's email
+function hookForm(formId, statusId, okMsg, check) {
+  document.getElementById(formId).addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    const form = ev.target, status = document.getElementById(statusId);
+    if (check) { const problem = check(form); if (problem) { status.className = "form-status err"; status.textContent = problem; return; } }
+    if (!SETTINGS.formspreeEndpoint) { status.className = "form-status err"; status.textContent = "Add your Formspree link in the SETTINGS section to turn on this form."; return; }
+    status.className = "form-status"; status.textContent = "Sending…";
+    try {
+      const data = new FormData(form);
+      if (formId === "contact-form" || formId === "home-form") { const picks = data.getAll("interest"); data.delete("interest"); data.append("interest", picks.join(", ")); }
+      const res = await fetch(SETTINGS.formspreeEndpoint, { method: "POST", body: data, headers: { Accept: "application/json" } });
+      if (res.ok) { form.reset(); status.className = "form-status ok"; status.textContent = okMsg; }
+      else throw new Error();
+    } catch { status.className = "form-status err"; status.textContent = "Sorry, something went wrong. Please call 312-884-9086."; }
+  });
+}
+hookForm("contact-form", "form-status", "Thank you! Your message was sent, and you'll hear back soon.", form => {
+  if (!form.name.value.trim() || !form.email.value.trim() || !form.message.value.trim()) return "Please fill in your name, email and additional information.";
+  if (!form.email.checkValidity()) return "Please enter a valid email address.";
+  if (!form.querySelector('#interest-set input:checked')) return "Please choose at least one service.";
+});
+hookForm("home-form", "home-status", "Thank you! Your message was sent, and you'll hear back soon.", form => {
+  if (!form.name.value.trim() || !form.email.value.trim() || !form.message.value.trim()) return "Please fill in your name, email and additional information.";
+  if (!form.email.checkValidity()) return "Please enter a valid email address.";
+  if (!form.querySelector('#home-interest input:checked')) return "Please choose at least one service.";
+});
+</script>
+</body>
+</html>
